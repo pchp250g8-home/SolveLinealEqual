@@ -1,1 +1,1 @@
-# SolveLinealEqual
+SolveLinealEqual, C# Tutorials. Simple Input/Output. Algorithms. DotNet Core Platform. Console Application. 
